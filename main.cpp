@@ -4,5 +4,6 @@ int #include<myhead.h>
 int main(int argc, const char *argv[])
 {
  cout<<"first commit"<<endl;
+ cout<<"second commit"<<endl;
  return 0;
 }
